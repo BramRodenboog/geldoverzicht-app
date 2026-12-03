@@ -1,5 +1,5 @@
 // Geldoverzicht service worker: app offline beschikbaar + afschriften ontvangen via Delen
-const VERSION = 'v3eed9d8783';
+const VERSION = 'v65a983eea4';
 const APP = 'app-' + VERSION;
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
